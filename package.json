@@ -1,9 +1,14 @@
 {
   "name": "plugunplugreminder",
-  "version": "2.0.0",
-  "description": "Play & Stop Sound in Node JS Applications using VLC",
+  "version": "2.1.0",
+  "description": "CLI tool that monitors your battery level and sends desktop notifications to plug in below 20% or unplug above 80%.",
   "type": "module",
-  "main": "index.js",
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "plugIn.png",
+    "unplug.png"
+  ],
   "dependencies": {
     "battery-level": "^3.0.0",
     "boxen": "^7.1.1",
@@ -15,10 +20,13 @@
     "access": "public"
   },
   "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "bin": {
-    "pur": "./index.js"
+    "pur": "./dist/index.js"
   },
   "repository": {
     "type": "git",
@@ -36,5 +44,10 @@
   "bugs": {
     "url": "https://github.com/s54a/plugUnplugReminderNodePackage/issues"
   },
-  "homepage": "https://github.com/s54a/plugUnplugReminderNodePackage#readme"
+  "homepage": "https://github.com/s54a/plugUnplugReminderNodePackage#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/node-notifier": "^8.0.5",
+    "typescript": "^7.1.2"
+  }
 }
