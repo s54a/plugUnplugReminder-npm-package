@@ -1,6 +1,6 @@
 {
   "name": "plugunplugreminder",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "CLI tool that monitors your battery level and sends desktop notifications to plug in below 20% or unplug above 80%.",
   "type": "module",
   "main": "dist/index.js",
@@ -26,7 +26,7 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "bin": {
-    "pur": "./dist/index.js"
+    "pur": "dist/index.js"
   },
   "repository": {
     "type": "git",
@@ -49,5 +49,6 @@
     "@types/node": "^26.6.12",
     "@types/node-notifier": "^8.0.5",
     "typescript": "^7.1.2"
-  }
+  },
+  "types": "dist/index.d.ts"
 }
